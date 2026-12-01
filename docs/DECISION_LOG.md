@@ -23,3 +23,6 @@ Solicitação integral e duas imagens: logo oficial e dashboard conceitual. Não
 
 ## Revisão V1.1 — autorização da marca
 O usuário solicitou explicitamente logo branca sobre o novo menu azul. Aplicado filtro CSS brightness(0) invert(1) exclusivamente à logo da sidebar; o arquivo original, proporções e demais aplicações coloridas permanecem preservados. A aprovação anterior pendente de versão negativa foi resolvida para essa aplicação.
+
+## Publicação autorizada — 01/12/2026
+Usuário solicitou envio para gabiaguiarl/Equalis e hospedagem em GitHub Pages. Publicado somente o projeto Equalis, na branch main e pasta raiz, com .nojekyll. Repositório N1 e seu remote foram preservados. Esta decisão substitui a entrega exclusivamente local registrada anteriormente.

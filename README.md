@@ -1,4 +1,4 @@
-# Equalis Prototype — V1.0
+# Equalis Prototype — V1.1
 
 Etapa 01 da Equalis Educação Digital. Projeto independente em `equalis/`; o projeto N1 na raiz foi preservado.
 
@@ -6,7 +6,8 @@ Etapa 01 da Equalis Educação Digital. Projeto independente em `equalis/`; o pr
 Requer Node.js 20.11 ou superior. Não há dependências a instalar.
 
 ```powershell
-cd C:\Users\admin\Documents\ChatGPT\fiap\equalis
+git clone https://github.com/gabiaguiarl/Equalis.git
+cd Equalis
 npm run dev
 ```
 Abra http://127.0.0.1:4175. Não abra index.html diretamente: os módulos JavaScript requerem HTTP.
@@ -28,3 +29,8 @@ Abra http://127.0.0.1:4175. Não abra index.html diretamente: os módulos JavaSc
 Não há backend, login, armazenamento persistente, IA, analytics ou chamadas a serviços externos. Recarregar apaga intenções. Estudante, gestor, turmas completas, atividades, relatórios e configurações estão previstos, não implementados.
 
 Consulte `docs/QA_REPORT.md` para as verificações e limitações. `docs/VALIDATION_PLAN.md` reserva os resultados para testes reais, ainda não executados.
+
+## Publicação
+Site: https://gabiaguiarl.github.io/Equalis/
+GitHub Pages configurado para main, pasta raiz. Arquivos estáticos e .nojekyll publicados sem dependências externas. No workspace original, a fonte continua em equalis/.
+

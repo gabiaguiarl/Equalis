@@ -19,3 +19,6 @@ Usar IDs P01 etc., sem nome, escola identificável ou aluno. Campos: tarefa, dis
 
 ## Protocolo a aprovar
 Definir responsável/controlador, finalidade, base legal aplicável, consentimento quando cabível, retenção e descarte, acesso restrito e canal de retirada. Proposta de retenção de notas: somente até encerramento da avaliação acadêmica, condicionada à aprovação do protocolo. Avaliar riscos de reidentificação. Não alegar conformidade LGPD por executar este roteiro.
+
+## Versão candidata após refinamento
+V1.2 é uma revisão anterior à coleta. Não foi usada em testes reais. Antes de recrutar participantes, definir uma tag específica da versão de teste, o roteiro e o protocolo. A baseline v1.1-pre-refinamento permite comparar decisões visuais, mas essa comparação não é evidência de resultado pedagógico.

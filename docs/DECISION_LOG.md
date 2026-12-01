@@ -26,3 +26,10 @@ O usuário solicitou explicitamente logo branca sobre o novo menu azul. Aplicado
 
 ## Publicação autorizada — 01/12/2026
 Usuário solicitou envio para gabiaguiarl/Equalis e hospedagem em GitHub Pages. Publicado somente o projeto Equalis, na branch main e pasta raiz, com .nojekyll. Repositório N1 e seu remote foram preservados. Esta decisão substitui a entrega exclusivamente local registrada anteriormente.
+
+## Refinamento V1.2 — 01/12/2026
+Solicitação atual determina sidebar branca e logo original; substitui a direção visual V1.1. Apenas módulos implementados permanecem na navegação. Informações futuras migram para Ajuda. Recomendação tem página própria e modal de detalhes; eliminar abertura automática evita reabertura após registrar intenção.
+
+A V1.1 foi preservada no Git antes de alterações, tag v1.1-pre-refinamento em a891daf. Novo módulo teacher-view.js separa apresentação docente das interações de app.js. teacher.css concentra regras atuais do painel sem acumular a revisão V1.1. Dados, KRs e hipóteses não foram alterados.
+
+Grid 12 colunas e cores restritas a significado visam facilitar leitura e priorização. São decisões de design a testar; não resultados de validação. Versão do futuro teste deve ser congelada separadamente.

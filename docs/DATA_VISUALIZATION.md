@@ -15,3 +15,6 @@ Mini barras usam o mesmo cenário A (82% e 46%), rotuladas como ilustrativas. N�
 Conclusão: A 21/28=75%; B 15/25=60%, ao menos uma trilha no mês. Aplicações: A 3, B 2 trilhas distintas; não taxa de docentes. Atenção: uma habilidade abaixo do limiar em cada turma. Matrícula: 28 e 25. Contexto demonstrativo; não mostrar porcentagem de evolução ou comparação entre escolas inexistente.
 
 Não usar intenção registrada como conclusão, avanço ou aplicação. Os KRs do piloto permanecem em PROJECT_CONTEXT.
+
+## Gráfico refinado na V1.2
+Mantida a definição, os valores e a origem simulada. Acrescentada escala explícita de 0 a 100%, referência tracejada de 60%, estados de atenção escritos e tabela com cabeçalhos semânticos. Barra âmbar #AD771B para contraste maior com o fundo #EFF3F8. Justificativa exibida: “O gráfico de barras horizontais facilita a comparação entre habilidades e a identificação de prioridades pedagógicas.” A referência de acertos não é o KR3 de avanço de aprendizagem.

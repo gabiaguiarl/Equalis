@@ -19,3 +19,6 @@ Autenticação, backend, cadastro, portal estudante/gestor, gestão integral de 
 
 ## Dados futuros
 Separar schoolId/classId/skillId/trailId, denominadores e período. Para KR3, registrar avaliação anterior/posterior comparável; para KR2, professores elegíveis e aplicações efetivas; para KR4, decisão registrada e representante elegível. Agregações atuais não bastam.
+
+## Revisão V1.2 — requisitos de navegação
+Indicadores voltam ao início; recomendação contém evidência explícita; sidebar branca recolhível, sem módulos futuros na lista principal; página Próximo Passo separada de Visão geral. O caminho #/recomendacao apresenta uma página e um botão de detalhes, sem abertura automática do modal. A validação real ainda não ocorreu.
